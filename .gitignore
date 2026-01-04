@@ -1,0 +1,10 @@
+# Editor/OS directories and files
+.idea
+.DS_Store
+
+# react stuff
+node_modules
+dist
+
+# environment
+.env
